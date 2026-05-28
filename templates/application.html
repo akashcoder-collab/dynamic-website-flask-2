@@ -1,0 +1,28 @@
+<h4>Application form</h4>
+<form action="/jobs/{{job['id']}}/apply" method="post">
+    <div class="mb-2">
+    <label>Full name</label><br>
+    <input type="text" required name="full_name" placeholder="Bruce wayne">
+    </div>
+    <div class="mb-2">
+    <label>Email</label><br>
+    <input type="email" required name="email" placeholder="Bruce@wayne.com">
+    </div>
+    <div class="mb-2">
+    <label>Linkdin URL</label><br>
+    <input type="url" name="linkdin" placeholder="https://linked.com/in/brucewayne">
+    </div>
+    <div class="mb-2">
+        <label>Education</label><br>
+        <textarea name="education"></textarea>
+    </div>
+    <div class="mb-2">
+        <label>Work Experiences</label><br>
+        <textarea name="work_expriences"></textarea>
+    </div>
+    <div class="mb-2">
+    <label>Resume URL</label><br>
+    <input type="url" name="resume_url">
+    </div>
+    <input type="submit" class="submit">
+</form>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Application page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+        #banner{
+            height: 360px;
+            width: 100%;
+            object-fit: cover;
+
+        }
+    </style>
+</head>
+<body>
+    {% include 'nav.html' %}
+    <img class="img-fluid" id="banner" src="{{ url_for('static', filename='job.jpg') }}" height="320">
+    <div class="container">
+        
+        
+        <h2 class="text-center mt-2 mb-4" style="margin-top: 16px;">Application is submitted successfully</h2>
+        <p>Your application for the role of  "{{job['title']}}" at open cosmos has been submitted.</p>
+        <div class="mb-2">
+        <h4>full name</h4>
+        <div>{{application['full_name']}}</div>
+        </div>
+        <div class="mb-2">
+        <h4>Email</h4>
+        <div>{{application['email']}}</div>
+        </div>
+        <div class="mb-2">
+        <h4>Linkdin</h4>
+        <div>{{application['linkedin_url']}}</div>
+        </div>
+        <div class="mb-2">
+        <h4>Education</h4>
+        <div>{{application['education']}}</div>
+        </div>
+        <div class="mb-2">
+        <h4>Work Experiences</h4>
+        <div>{{application['work_experience']}}</div>
+        </div>
+        <div class="mb-2">
+        <h4>Resume URL</h4>
+        <div>{{application['resume_url']}}</div>
+        </div>
+    </div>
+    {% include 'footer.html' %}
+</body>
+</html>
